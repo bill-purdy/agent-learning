@@ -1,6 +1,7 @@
 """
 Summarize Git Status
 More text here
+A safe place to add text
 """
 
 import subprocess
